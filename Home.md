@@ -3,6 +3,9 @@
 
 ## 📜 Contributing Translation
 
+🎉 For Non-Developers: You can also contribute improving the translation by using this Sheet:
+https://docs.google.com/spreadsheets/d/1boRpeELHOXZ87bhBHSudWT7hOR00Vy5CJPBJivX-xps/edit?usp=sharing
+
 ### For adding a new language
 
 <br>
