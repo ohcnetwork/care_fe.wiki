@@ -14,7 +14,7 @@ https://docs.google.com/spreadsheets/d/1boRpeELHOXZ87bhBHSudWT7hOR00Vy5CJPBJivX-
 - Run the command `node update_locale.js <LANG_CODE>`
     Eg: `node update_locale.js ml` for Malayalam
 - The command will create a directory with default locale files and you can start translating them.
-- After it's done, add the new language to `care_fe/src/Locale/config.ts` file.
+- After it's done, add the new language to `care_fe/src/Locale/config.ts` file and also import it in `care_fe/src/i18n.ts` 🚀
 
 
 ### For improving the existing language
