@@ -3,5 +3,5 @@
 
 ## 📑 Table of Contents
 
-- 📜 [Contributing Translations](https://www.google.com/)
+- 📜 [Contributing Translations](https://github.com/coronasafe/care_fe/wiki/Contributing-Translation)
 
